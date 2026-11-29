@@ -29,7 +29,7 @@
     </tr>
     <tr>
       <td align="left">ECHO</td>
-      <td align="left">2026.03 ~ </td>
+      <td align="left">2026.03 ~ 2026.11</td>
       <td align="left">제10대 학생회 기획부 부장</td>
     </tr>
     <tr>
